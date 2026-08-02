@@ -114,7 +114,6 @@ public class JQuickConnectorXmlInvocationHandler extends JQuickXmlInvocationHand
         executor.addErrorListener(error -> {String message=String.format("Failed: Line %d:%d - %s%n",  error.getLine(), error.getCharPosition(), error.getMessage());console.log(JLogLevel.ERROR,message);});
         try {
             String curlString=replaceVariables(lexer,context);
-            console.log(JLogLevel.INFO,"Merged curl command:"+ curlString);
             JQuickConnectorFactory factory = new JQuickConnectorFactory(context,type,connector,name,processor);
             JQuickDataSet dataSet = factory.executeQuery(lexer);
             return dataSet;

@@ -17,7 +17,6 @@ package com.github.paohaijiao.factory;
 
 import com.github.paohaijiao.assembler.JQuickConnectorDataSetAssembler;
 import com.github.paohaijiao.console.JConsole;
-import com.github.paohaijiao.dataset.JQuickConnectorDataSet;
 
 import com.github.paohaijiao.field.JQuickConnectorProcessor;
 import com.github.paohaijiao.handler.JQuickConnectorHandler;

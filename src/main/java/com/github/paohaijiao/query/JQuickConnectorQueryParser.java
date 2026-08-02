@@ -41,9 +41,7 @@ public class JQuickConnectorQueryParser {
     public JQuickConnectorParsedQuery parse(String query) {
         JConsole console = new JConsole();
         JQuickConnectorExecutor executor = new JQuickConnectorExecutor(context);
-        console.log(JLogLevel.INFO, "query: " + query);
         JQuickConnectorParsedQuery parsedQuery = executor.execute(query);
-        console.log(JLogLevel.INFO, "parsedQuery: " + parsedQuery);
         return parsedQuery;
     }
 }

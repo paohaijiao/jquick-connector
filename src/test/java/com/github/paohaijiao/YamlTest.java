@@ -15,7 +15,6 @@
  */
 package com.github.paohaijiao;
 
-import com.github.paohaijiao.dataset.JQuickConnectorDataSet;
 import com.github.paohaijiao.factory.JQuickConnectorFactory;
 import com.github.paohaijiao.param.JContext;
 import com.github.paohaijiao.statement.JQuickDataSet;

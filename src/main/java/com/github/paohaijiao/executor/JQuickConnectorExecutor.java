@@ -16,6 +16,8 @@
 package com.github.paohaijiao.executor;
 
 import com.github.paohaijiao.antlr.impl.JAbstractAntlrExecutor;
+import com.github.paohaijiao.banner.JQuickBanner;
+import com.github.paohaijiao.banner.impl.JQuickBannerImpl;
 import com.github.paohaijiao.exception.JAntlrExecutionException;
 import com.github.paohaijiao.param.JContext;
 import com.github.paohaijiao.parser.JQuickConnectorLexer;
@@ -51,6 +53,8 @@ public class JQuickConnectorExecutor extends JAbstractAntlrExecutor<String, JQui
 
     @Override
     protected JQuickConnectorParsedQuery parse(Parser parser) throws JAntlrExecutionException {
+        JQuickBanner banner= JQuickBannerImpl.getInstance();
+        banner.printBanner();
         JQuickConnectorParser calcParser = (JQuickConnectorParser) parser;
         JQuickConnectorParser.SelectContext tree = calcParser.select();
         JQuickConnectorCommonVisitor visitor = new JQuickConnectorCommonVisitor(this.context);
